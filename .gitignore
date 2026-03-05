@@ -1,0 +1,19 @@
+# Токен и секреты
+.env
+*.env
+
+# База данных
+*.db
+*.sqlite3
+
+# Фото пользователей
+photos/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+config.py
